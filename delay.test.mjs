@@ -10,3 +10,7 @@ test("zero days means immediate delivery", () => {
 test("missing delay uses the default", () => {
   assert.equal(delay(undefined), 3);
 });
+
+test("an explicit delay is preserved", () => {
+  assert.equal(delay(7), 7);
+});
